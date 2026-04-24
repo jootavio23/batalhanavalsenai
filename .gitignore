@@ -1,0 +1,47 @@
+[Bb]in/
+[Ob]j/
+[Aa]rm/
+[Aa]rm64/
+[Xx]64/
+[Xx]86/
+out/
+
+## --- Arquivos do Visual Studio ---
+.vs/
+*.user
+*.userosscache
+*.sln.docattachments
+*.suo
+*.userprefs
+
+## --- Arquivos do Visual Studio Code ---
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+## --- Dependências (NuGet e Node) ---
+project.lock.json
+project.fragment.lock.json
+artifacts/
+nupkg/
+# Se usar bibliotecas de front-end:
+node_modules/
+wwwroot/lib/
+
+## --- Publicação e Logs ---
+*.log
+*.pubxml
+*.publishproj
+publish/
+
+## --- Segredos e Configurações Locais ---
+appsettings.Development.json
+appsettings.Local.json
+*.secrets.json
+.env
+
+## --- Arquivos de Sistema ---
+.DS_Store
+Thumbs.db
